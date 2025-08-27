@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sushi Bites - Sistema de Gestión</title>
+	<link rel="stylesheet" href="css/style.css">
+	<!-- Google Font for modern look -->
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+	<div id="app">
+		<!-- Login Section -->
+		<div id="loginSection" class="section">
+			<div class="login-container">
+				<div class="login-card">
+					<div class="login-header">
+						<h1><i class="fas fa-fish"></i> Sushi<span class="highlight">BITES</span></h1>
+						<p>Sistema de Gestión Restaurante</p>
+					</div>
+					<form id="loginForm">
+						<div class="input-group">
+							<i class="fas fa-envelope"></i>
+							<input type="email" id="email" placeholder="Email" required>
+						</div>
+						<div class="input-group">
+							<i class="fas fa-lock"></i>
+							<input type="password" id="password" placeholder="Contraseña" required>
+						</div>
+						<button type="submit" class="login-btn">Iniciar Sesión</button>
+					</form>
+					<p class="register-link">¿No tienes cuenta? <a href="#" id="showRegister">Registrarse</a></p>
+				</div>
+			</div>
+		</div>
+
+		<!-- Main App Section -->
+		<div id="appSection" class="hidden">
+			<!-- Sidebar -->
+			<nav class="sidebar">
+				<div class="sidebar-header">
+                    <!-- Logo image inserted. The image will be styled via CSS -->
+                    <img src="logo.png" alt="Sushi Bites" class="logo-image">
+				</div>
+				<ul class="sidebar-menu">
+					<li class="menu-item active" data-section="dashboard">
+						<i class="fas fa-chart-line"></i>
+						<span>Dashboard</span>
+					</li>
+					<li class="menu-item" data-section="inventario">
+						<i class="fas fa-boxes"></i>
+						<span>Inventario</span>
+					</li>
+					<li class="menu-item" data-section="caja">
+						<i class="fas fa-wallet"></i>
+						<span>Caja</span>
+					</li>
+					<li class="menu-item" data-section="reportes">
+						<i class="fas fa-chart-bar"></i>
+						<span>Reportes</span>
+					</li>
+					<li class="menu-item" data-section="chat-financiero">
+						<i class="fas fa-robot"></i>
+						<span>Chat Financiero</span>
+						<span class="badge">IA</span>
+					</li>
+					<li class="menu-item" data-section="personal">
+						<i class="fas fa-users"></i>
+						<span>Personal</span>
+					</li>
+					<li class="menu-item" data-section="configuracion">
+						<i class="fas fa-cog"></i>
+						<span>Configuración</span>
+					</li>
+				</ul>
+			</nav>
+
+			<!-- Main Content -->
+			<div class="main-content">
+				<!-- Header -->
+                <header class="main-header">
+                    <div class="header-left">
+                        <!-- Sidebar toggle button for mobile -->
+                        <button id="sidebarToggle" class="sidebar-toggle-btn" aria-label="Abrir menú">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <h1 id="pageTitle">Dashboard - Gestión Financiera</h1>
+                        <p id="pageSubtitle">Análisis financiero en tiempo real</p>
+                    </div>
+                    <div class="header-right">
+						<div class="user-profile">
+							<i class="fas fa-user-circle"></i>
+							<span id="userName">Ana García</span>
+							<button id="logoutBtn" class="logout-btn">
+								<i class="fas fa-sign-out-alt"></i>
+							</button>
+						</div>
+					</div>
+				</header>
+
+				<!-- Content Sections -->
+				<div class="content-wrapper">
+					<!-- Dashboard Section -->
+					<div id="dashboard-content" class="content-section active">
+						<!-- Dashboard content will be loaded here -->
+					</div>
+
+
+					<!-- Inventario Section -->
+					<div id="inventario-content" class="content-section">
+						<!-- Inventario content will be loaded here -->
+					</div>
+
+					<!-- Caja Section -->
+					<div id="caja-content" class="content-section">
+						<!-- Caja content will be loaded here -->
+					</div>
+
+					<!-- Reportes Section -->
+					<div id="reportes-content" class="content-section">
+						<!-- Reportes content will be loaded here -->
+					</div>
+
+					<!-- Chat Financiero Section -->
+					<div id="chat-financiero-content" class="content-section">
+						<!-- Chat Financiero content will be loaded here -->
+					</div>
+
+					<!-- Personal Section -->
+					<div id="personal-content" class="content-section">
+						<!-- Personal content will be loaded here -->
+					</div>
+
+					<!-- Configuración Section -->
+					<div id="configuracion-content" class="content-section">
+						<!-- Configuración content will be loaded here -->
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Firebase SDKs -->
+	<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+	<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+	<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+
+	<!-- Chart.js removed -->
+
+    <!-- Chart.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Scripts -->
+	<script src="js/firebase.js"></script>
+	<script src="js/auth.js"></script>
+	<script src="js/navigation.js"></script>
+	<script src="js/dashboard.js"></script>
+	<script src="js/inventario.js"></script>
+	<script src="js/caja.js"></script>
+	<script src="js/reportes.js"></script>
+	<script src="js/advisor.js"></script>
+	<script src="js/personal.js"></script>
+	<script src="js/configuracion.js"></script>
+</body>
+
+</html>
